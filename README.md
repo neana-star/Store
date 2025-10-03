@@ -1,0 +1,2 @@
+# Store
+Types of stores
